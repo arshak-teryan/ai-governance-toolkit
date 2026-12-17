@@ -1,23 +1,39 @@
 # AI Governance Toolkit
 
-Practical templates and checklists for AI governance and AI security.
+Plain, editable starting points for teams that use AI tools and want to know who decides, who is responsible and what data goes where.
 
-## Who it is for
+**Status:** v0.1 (draft), not yet tested with teams.
+**Author:** Arshak Teryan
+**Language:** English. Other languages may follow.
 
-Teams that build, buy or run software with AI: engineering, IT security, data protection and the business owners who answer for the risk.
+## What is in this repository
 
-## What is in it
+| Folder | What it is | Format |
+|---|---|---|
+| `inventory/` | AI Use Inventory: a list of the AI tools a team actually uses, with data types, owner and decision | XLSX, CSV, guide |
+| `ownership/` | Who Owns the Risk: a RACI sheet for AI risks and decisions | Markdown |
+| `vendors/` | AI Tool Questionnaire: questions to ask a vendor before a team starts to use its tool | Markdown |
+| `policy/` | AI Acceptable-Use Starter: a short policy to adapt | Markdown |
 
-- [AI Security Gates for CI/CD](delivery-gates/README.md): ten checks, each with the evidence to keep and the role that approves.
+## How to use it
 
-## Status
+1. Start with the inventory. You cannot govern what you do not know about.
+2. Fill the ownership sheet, so each decision has one accountable role.
+3. Use the questionnaire for every new tool and for tools already in use.
+4. Adapt the acceptable-use starter and have it reviewed by your own legal and data protection advisers.
 
-Draft, not field-tested. Feedback from practice is welcome.
+## What this is not
 
-## Disclaimer
-
-A starting point, not legal or audit advice. Using these templates does not make a system secure or compliant.
+These files are starting points. They are not legal advice, they do not make anyone compliant with any law or standard, and they do not replace advice from qualified professionals. See `DISCLAIMER.md`.
 
 ## Licence
 
-Text and templates: CC BY 4.0, see [LICENSE](LICENSE). Credit: AI Governance Toolkit by Arshak Teryan.
+Documents and templates: Creative Commons Attribution 4.0 International (CC BY 4.0). You may use, copy and adapt them, including commercially, if you credit the author. See `LICENSE`.
+
+## Related
+
+For teams that ship applications built on language models: [AI Security Toolkit](https://github.com/arshak-teryan/ai-security-toolkit), including the AI Security Gates for CI/CD.
+
+## Feedback
+
+Issues and suggestions are welcome through GitHub issues.
